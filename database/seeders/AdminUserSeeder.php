@@ -22,7 +22,7 @@ class AdminUserSeeder extends Seeder
                 'password' => 'admin@1234', 
             ]
         );
-
+    
         $admin->assignRole('admin');
 
 
