@@ -19,7 +19,7 @@ class AdminUserSeeder extends Seeder
                 'email' => 'admin@gmail.com',
                 'phone' => '9518257449',
                 'bio' => 'Super Admin User',
-                'password' => 'Admin@123', 
+                'password' => 'admin@1234', 
             ]
         );
 
